@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задание 2</title>
+  <link rel="stylesheet" href="2.css">
+</head>
+<body>
+  <button onclick="toggleTheme()">🌙 Тёмная / ☀️ Светлая</button>
+
+  <h2>Контактная форма</h2>
+
+  <form onsubmit="showResult(); return false;">
+    <label>Фамилия: <input type="text" id="lastName" required></label><br><br>
+    <label>Имя: <input type="text" id="firstName" required></label><br><br>
+    <label>Email: <input type="email" id="email" required></label><br><br>
+    <label>Телефон: <input type="tel" id="phone" required></label><br><br>
+    <button type="submit">Отправить</button>
+  </form>
+
+  <div id="result" style="display:none;">
+    <h3>Введённые данные:</h3>
+    <p><b>Фамилия:</b> <span id="rLast"></span></p>
+    <p><b>Имя:</b> <span id="rFirst"></span></p>
+    <p><b>Email:</b> <span id="rEmail"></span></p>
+    <p><b>Телефон:</b> <span id="rPhone"></span></p>
+  </div>
+
+  <script src="2.js"></script>
+</body>
+</html>

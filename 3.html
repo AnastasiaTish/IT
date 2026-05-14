@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задание 3</title>
+  <link rel="stylesheet" href="3.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vue/3.4.21/vue.global.prod.min.js"></script>
+</head>
+<body>
+
+  <div id="app">
+    <h2>Конвертер скорости</h2>
+
+    <label>км/ч:
+      <input type="number" v-model="kmh" @input="fromKmh">
+    </label>
+    <br><br>
+    <label>м/с:
+      <input type="number" v-model="ms" @input="fromMs">
+    </label>
+  </div>
+
+  <script src="3.js"></script>
+</body>
+</html>
